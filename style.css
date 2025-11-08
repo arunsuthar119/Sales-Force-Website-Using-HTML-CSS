@@ -1,0 +1,224 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+
+}
+html,body{
+    height: 100%;
+    width: 100%;
+
+}
+#main{
+    height: 100%;
+    width: 100%;
+    background-color: white;
+}
+
+#head{
+    height: 10%;
+    width: 100%;
+    background-color: white;
+    position: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+
+}#nav img{
+    height: 20%;
+    width: 20%;
+    object-fit: cover;
+    margin-left: 100px;
+}
+#error{
+    height: 10%;
+    width: 100%;
+    background-color: rgb(202, 17, 17);
+
+}
+
+#page1{
+    height: 80%;
+    width: 100%;
+    background-color: white;
+    display: flex;
+}
+#head1
+{
+    height: 5%;
+    width: 100;
+    background-color: rgb(0, 0, 71);
+}
+#head1 h4{
+    color: white;
+   text-align: center;
+   padding-top: 7px;
+}
+.box1{
+    height: 90%;
+    width: 50%;
+    margin-top: 25px;
+    margin-bottom: 25px;
+    margin-left: 95px;
+    margin-right: 25px;
+    background-color:white;
+    overflow: hidden;
+}
+.box1 video{
+    margin-top: -440px;
+    margin-left: 50px;
+    height: 70%;
+    width: 88%;
+    display: flex;
+    border-radius: 15px;
+    object-fit: cover;
+}
+.box1 img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.box1 h1{
+    color: rgb(4, 4, 49);
+    margin-top: 40px;
+    margin-left: 25px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.box1 h2{
+    color: black;
+    margin-top: 35px;
+    margin-left: 25px;
+    font-family:"Times New Roman", Times, serif";
+
+}
+#btns{
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+#btns h4{
+    margin-top: 7px;
+}
+#btn1{
+    margin-top: 60px;
+    margin-left: 25px;
+    width: 120px;
+    height: 40px;
+    border: 2px;
+    border-color: rgb(14, 14, 103);
+    border-style: solid;
+    background-color: rgb(180, 249, 249);
+}
+#btn1:hover{
+    background-color: rgb(64, 64, 194);
+}
+#btn2{
+    margin-top: 60px;
+    margin-left: 25px;
+    width: 120px;
+    height: 40px;
+    border: 2px;
+    border-color: rgb(14, 14, 103);
+    border-style: solid;
+}
+#btn2:hover{
+    background-color: aqua;
+}
+#bottom{
+    height: 10%;
+    width: 100%;
+    margin-top: -40px;
+    margin-bottom: 30px;
+    margin-left: 25px;
+    margin-right: 25px;
+
+    background-color: white;
+}
+#bottom h1{
+    color: rgb(15, 1, 27);
+    text-align: center;
+    padding-top: 10px;
+    font-family:Arial, Helvetica, sans-serif;
+}
+#box{
+    height: 30px;
+    width: 100px;
+    margin-right: 15px;
+    margin-right: 15px;
+    background-color: rgb(20, 134, 20);
+
+}
+#box h4{
+    padding-left: 5px;
+    padding-right: 5px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+#main1{
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+}
+#page2{
+    height: 60%;
+    width: 100%;
+    background-color: white;
+    display: flex;
+align-items: center;
+justify-content: center;
+
+}
+.card{ 
+    height: 400px;
+    width: 280px;
+    border-color: rgb(1, 1, 25);
+    border-radius: 10px;
+    border-style: solid;
+    margin-bottom: 25px;
+    margin-left: 40px;
+    margin-right: 20px;
+    background-color: white;
+    overflow: hidden;
+    
+
+}
+.card img{
+      height: 180px;
+      width: 280px;
+      object-fit: cover;
+}
+.card h2{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin-top: 25px;
+    margin-left:15px;
+    color: rgb(2, 2, 59);
+
+}
+.card h4{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin-top: 25px;
+    margin-left:15px;
+}
+.card a{
+    margin-left: 15px;
+}
+#card1 button {
+    margin-left: 40%;
+    margin-top: 50px;
+    
+}
+@media (max-width: 768px) {
+    #head {
+        flex-direction: column;
+        height: auto; /* Adjust height for smaller screens */
+    }
+    .box1 {
+        width: 90%; /* Adjust width for smaller screens */
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .card {
+        width: 100%; /* Make cards full width on small screens */
+    }
+}
